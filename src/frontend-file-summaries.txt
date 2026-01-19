@@ -1,0 +1,4 @@
+{
+  "frontend/src/App.tsx": "Main application component that displays the centered text \"Utopia\" with minimal styling.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining design tokens for light and dark modes, and base Tailwind directives."
+}
